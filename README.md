@@ -1,34 +1,30 @@
-## Bienvenidos a mi GitHub!
+# Hi, I'm Facu
 
+I'm a UX/UI, web and visual designer from Córdoba, Argentina. I also build the websites I design.
 
-<!-- <div>
-  <a href="https://github.com/FacuAranda1">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=FacuAranda1&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FacuAranda1&layout=compact&langs_count=7&theme=tokyonight"/>
-</div> -->
-  
- ## Skills and Tools
-<div style="display: inline_block"><br>
-  <img align="center" alt="Facu-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Facu-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Facu-PHP" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
-  <img align="center" alt="Facu-mysql" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
-  <img align="center" alt="Facu-apache" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apache/apache-original.svg">
-  <img align="center" alt="Facu-bootstrap" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg">
-  <img align="center" alt="Facu-ps" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg">
-  <img align="center" alt="Facu-premiere" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/premierepro/premierepro-original.svg">
-  <img align="center" alt="Facu-xd" height="40" width="40" src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg">
-  <img align="center" alt="Facu-PHP" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
+I like things to be quick to understand and nice to look at, in that order.
 
-</div>
-  
- ##
-  
- <div>
- <a href="https://www.linkedin.com/in/facundo-aranda-599225211/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-   
- </div>
-  
+## Projects
 
-  <img align="center" src="https://img.shields.io/github/followers/FacuAranda1.svg?style=social&label=Follow&maxAge=2592000">
-  
+- **[Lumos.app](https://www.behance.net/gallery/220531623/Lumosapp-a-clearer-path-to-your-next-job)** - A job search app. Personal UX case study.
+- **Reservapp** - An app for booking restaurants and bars. Personal UX case study.
+- **[BUDA Partners](https://budapartners.com)** - Website for an investment firm. Design and development.
+- **[Bilab Studio](https://bilab.studio)** - Website for a branding and design agency, built in Framer. Development only; the design isn't mine.
+
+## What I do
+
+- **UX/UI** - Research, flows, wireframes, prototypes, design systems and testing.
+- **Web** - Responsive sites and landing pages, from design to development.
+- **Visual** - Rebranding, social media assets and presentations.
+
+Currently at Muna, doing HTML layout and visual design, and working independently on websites.
+
+**Tools:** Figma, Framer, HTML, CSS, JavaScript, React, Next.js
+
+## Find me
+
+- **[LinkedIn](https://www.linkedin.com/in/facundoaranda00/)** - The best place to reach me.
+- **[Behance](https://www.behance.net/facundoaranda3)** - My case studies.
+- **My website {}**
+
+*También hablo español, obvio.*
