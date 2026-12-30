@@ -16,9 +16,8 @@ I like things to be quick to understand and nice to look at, in that order.
 - **UX/UI** - Research, flows, wireframes, prototypes, design systems and testing.
 - **Web** - Responsive sites and landing pages, from design to development.
 - **Visual** - Rebranding, social media assets and presentations.
+- **AI solutions** - Tools and automations that take repetitive work out of design and development.
 
 Currently at Muna, doing HTML layout and visual design, and working independently on websites.
-
-**Tools:** Figma, Framer, HTML, CSS, JavaScript, React, Next.js
 
 *También hablo español, obvio.*
